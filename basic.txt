@@ -1,0 +1,43 @@
+MEAN stack 
+>>  mean  
+m: monodb(database)
+e expressjs(backend)
+a: angular(fronted)
+n : nodejs(backend)
+
+  other stack
+  means mern java full stack
+
+  web dev
+building/developer team
+testing team (manual testing/automated tester )
+hosting team(devops team)
+maintenace team /support team
+
+SDLC(software development life cycle ):
+waterfall model
+agile model
+spiral model
+iterative model
+incremental model
+v shape model
+rad(rapid application development ) model
+
+URL(uniform resources locater)
+https://www.instagram.com
+
+https : protocol
+education: sub domain
+.edu:tld(top level domain)
+fullstac:kpath/location
+rohanacademy:server/domain name
+
+protocol:
+https: hyper text transfer protocol secure
+http:hyper text transfer protocol
+tcp: transmission control protocol
+upd: user datagram protocol
+smtp:simple mail transfer protocol
+ftp:file transfer protocol
+ip:internet protocol
+     
